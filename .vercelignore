@@ -1,0 +1,4 @@
+_assets/
+.env*
+credentials.txt
+.agents/

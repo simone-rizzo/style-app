@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local assets / credentials (not for VCS)
+_assets/
+credentials.txt
